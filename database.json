@@ -1,0 +1,22 @@
+{
+  "medicalRecords": [
+    {
+      "id": 1,
+      "title": "Cardiology Consultation",
+      "doctor": "Dr. Smith",
+      "date": "October 15, 2025",
+      "details": "Patient reported mild chest pain. EKG is normal. Advised to monitor and follow up in one month."
+    },
+    {
+      "id": 2,
+      "title": "Annual Physical Exam",
+      "doctor": "Dr. Jones",
+      "date": "September 2, 2025",
+      "details": "Patient is in good health. All vitals are stable. Blood work ordered."
+    }
+  ],
+  "labResults": [
+      { "id": 101, "title": "Complete Blood Count", "file": "/files/cbc_report.pdf" },
+      { "id": 102, "title": "Lipid Panel", "file": "/files/lipid_report.pdf" }
+  ]
+}
